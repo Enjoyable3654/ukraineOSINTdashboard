@@ -1,1 +1,1 @@
-{"date":"2026-06-23","sources":{"lost_warinua":{"status":"ok","fetched_at_utc":"2027-01-01T13:45:05+00:00","endpoint":"https://t.me/s/lost_warinua","events":2,"no_coordinates":1,"no_coordinates_ids":[142597],"files":["lost_warinua/points/events.geojson"]}}}
+{"date":"2026-06-23","sources":{"lost_warinua":{"status":"ok","fetched_at_utc":"2027-01-02T12:20:46+00:00","endpoint":"https://t.me/s/lost_warinua","events":2,"no_coordinates":2,"no_coordinates_ids":[142597,146804],"files":["lost_warinua/points/events.geojson"]}}}
